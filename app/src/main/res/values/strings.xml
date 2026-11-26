@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">MathDocx</string>
+    <string name="library_subtitle">Tài liệu Toán học chuẩn xác trên di động</string>
+    <string name="open_docx_file">Mở file .docx</string>
+    <string name="new_document">Tạo mới</string>
+    <string name="search_documents_hint">Tìm đề thi, giáo án, bài tập…</string>
+    <string name="tag_all">Tất cả</string>
+    <string name="tag_exam">Đề kiểm tra</string>
+    <string name="tag_lesson">Giáo án</string>
+    <string name="tag_solution">Lời giải chi tiết</string>
+    <string name="tag_other">Khác</string>
+    <string name="compare_mode_label">So sánh</string>
+    <string name="compare_mode_banner">Chế độ Xem gốc vs Xem chuẩn đang bật</string>
+    <string name="original_word_label">Gốc (Word / OMML)</string>
+    <string name="rendered_standard_label">Chuẩn MathDocx</string>
+    <string name="insert_formula">Thêm công thức</string>
+    <string name="edit_formula">Sửa công thức</string>
+    <string name="edit_paragraph">Sửa đoạn văn</string>
+    <string name="add_paragraph">Thêm đoạn mới</string>
+    <string name="save_overwrite">Lưu đè .docx</string>
+    <string name="save_copy_docx">Lưu bản sao .docx</string>
+    <string name="export_pdf">Xuất PDF</string>
+    <string name="share_pdf">Chia sẻ PDF</string>
+    <string name="share_docx">Chia sẻ .docx</string>
+    <string name="handwriting_tab">Viết tay</string>
+    <string name="apply_formula">Áp dụng</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="dark_mode_toggle">Đổi giao diện Sáng/Tối</string>
+    <string name="back_cd">Quay lại</string>
+    <string name="more_options_cd">Tùy chọn khác</string>
+    <string name="empty_library_title">Chưa có tài liệu nào</string>
+    <string name="empty_library_desc">Mở file .docx từ điện thoại, Zalo, Telegram hoặc Google Drive để xem chuẩn công thức Toán.</string>
+    <string name="unsaved_changes_badge">Đã sửa</string>
+    <string name="formula_preview_hint">Xem trước công thức trực tiếp</string>
+    <string name="latex_input_placeholder">Nhập LaTeX hoặc gõ nhanh (vd: a/b, x^2, int)…</string>
+</resources>

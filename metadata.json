@@ -1,0 +1,6 @@
+{
+  "name": "MathDocx",
+  "description": "Đọc, hiển thị chuẩn và soạn thảo nhanh công thức Toán học trong file .docx dành cho giáo viên Toán trung học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
